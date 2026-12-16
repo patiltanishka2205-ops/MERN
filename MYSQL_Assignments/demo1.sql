@@ -1,8 +1,11 @@
-CREATE DATABASE dkte_db;
-USE dkte_db;
-CREATE TABLE students(
-    rollno INT,
+show databases;
+CREATE TABLE products(
+    pid INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(20),
-    email VARCHAR(50),
-    city VARCHAR(15)
+    price DECIMAL(7,2)
 );
+insert into  products( name ,price)
+values("pen",20);
+
+insert into products(name,price)
+values("pencil",5)
