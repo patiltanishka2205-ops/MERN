@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        h3 {
+            text-align: center;
+            color: gray;
+            font-weight: normal;
+        }
+
+        label {
+            display: block;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+
+        input[type="button"] {
+            background-color: #667eea;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        input[type="button"]:hover {
+            background-color: #764ba2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form>
+
+        <h1>Welcome Back!</h1>
+        <h3>Login to your account</h3>
+
+        <div>
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email">
+        </div>
+
+        <div>
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password">
+        </div>
+
+        <div>
+            <input type="button" value="Login">
+        </div>
+
+        <h3>Don't have an account? Register</h3>
+
+    </form>
+
+</body>
+</html>
